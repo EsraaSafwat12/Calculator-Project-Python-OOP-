@@ -37,7 +37,7 @@ class AdvancedCalculator(BasicCalculator):
         for _ in range(10):
             x = (x + a / x) / 2
         return x
-from calculator import AdvancedCalculator
+
 
 def main():
     calc = AdvancedCalculator()
@@ -59,27 +59,27 @@ def main():
             print("Goodbye!")
             break
 
-        try:
-            if choice == "7":
-                a = float(input("Enter number: "))
-                print("Result:", calc.sqrt(a))
-            else:
-                a = float(input("Enter first number: "))
-                b = float(input("Enter second number: "))
+        if choice == "7":
+            a = float(input("Enter number: "))
+            print("Result:", calc.sqrt(a))
+        else:
+            a = float(input("Enter first number: "))
+            b = float(input("Enter second number: "))
 
-                if choice == "1":
-                    print("Result:", calc.add(a, b))
-                elif choice == "2":
-                    print("Result:", calc.subtract(a, b))
-                elif choice == "3":
-                    print("Result:", calc.multiply(a, b))
-                elif choice == "4":
-                    print("Result:", calc.divide(a, b))
-                elif choice == "5":
-                    print("Result:", calc.modulus(a, b))
-                elif choice == "6":
-                    print("Result:", calc.power(a, b))
-                else:
-                    print("Invalid choice")
-        except ValueError:
-            print("Invalid input! Please enter a number.")
+            if choice == "1":
+                print("Result:", calc.add(a, b))
+            elif choice == "2":
+                print("Result:", calc.subtract(a, b))
+            elif choice == "3":
+                print("Result:", calc.multiply(a, b))
+            elif choice == "4":
+                print("Result:", calc.divide(a, b))
+            elif choice == "5":
+                print("Result:", calc.modulus(a, b))
+            elif choice == "6":
+                print("Result:", calc.power(a, b))
+            else:
+                print("Invalid choice")
+
+
+main()
